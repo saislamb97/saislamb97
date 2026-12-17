@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="264" viewBox="0 0 900 264" role="img" aria-labelledby="title description">
+  <title id="title">Saiful Islam · Software Engineer</title>
+  <desc id="description">Backend engineering, distributed systems, full-stack development and applied AI. A dashboard and phone exchange data with a server.</desc>
+  <style>
+    text { fill: #f7faff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
+    .name { font-size: 60px; font-weight: 700; letter-spacing: -2px; }
+    .role { font-size: 25px; fill: #e2ebff; }
+    .tag { font: 18px "SFMono-Regular", Consolas, "Liberation Mono", monospace; fill: #78f1d4; }
+    .compact { display: none; }
+    .s-packet { stroke-dasharray: 5 145; stroke-dashoffset: 5; animation: transmit 4.5s linear infinite; stroke-linecap: round; stroke-width: 2.6; }
+    .s-beacon { animation: beacon 2.8s ease-in-out infinite; }
+    @keyframes transmit { to { stroke-dashoffset: -295; } }
+    @keyframes beacon { 0%,100% { opacity: 1; } 50% { opacity: .3; } }
+    /* The README also selects the still fragment for browsers that isolate image preferences. */
+    #still:target * { animation: none; }
+    @media (prefers-reduced-motion: reduce) { .s-packet, .s-beacon { animation: none; } }
+    @media (max-width: 580px) {
+      .desktop { display: none; }
+      .compact { display: inline; }
+      .name { font-size: 68px; }
+      .role { font-size: 34px; }
+      .tag { font-size: 26px; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="base" x2="1" y2=".5"><stop stop-color="#101e3b"/><stop offset="1" stop-color="#080f24"/></linearGradient>
+    <radialGradient id="halo" cx=".81" cy=".42" r=".5">
+      <stop stop-color="#193e80"/><stop offset="1" stop-color="#173775" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".25" stop-color="white"/></linearGradient>
+    <mask id="grid-fade"><rect width="340" height="220" fill="url(#fade)"/></mask>
+    <clipPath id="bounds"><rect width="900" height="264" rx="11"/></clipPath>
+  </defs>
+  <g id="still" clip-path="url(#bounds)">
+    <rect width="900" height="264" fill="url(#base)"/>
+    <rect width="900" height="264" fill="url(#halo)"/>
+    <g transform="translate(492 0) scale(1.2)">
+      <defs>
+       <pattern id="s-net" width="56" height="28" patternUnits="userSpaceOnUse">
+        <path d="M0 14 28 0 56 14 28 28Z" fill="none" stroke="#719af0" opacity=".18" stroke-width=".65"/>
+        <circle cx="28" r="1.2" fill="#9abaff" opacity=".5"/>
+       </pattern>
+       <linearGradient id="s-panel" x2=".8" y2="1"><stop stop-color="#3158a9"/><stop offset="1" stop-color="#102045"/></linearGradient>
+       <linearGradient id="s-top" x1="0" y1=".4" x2="1" y2="1"><stop stop-color="#76a5ff"/><stop offset="1" stop-color="#4363d9"/></linearGradient>
+       <linearGradient id="s-glass" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#5df5d8" stop-opacity=".38"/><stop offset="1" stop-color="#3dd5f6" stop-opacity="0"/></linearGradient>
+       <g id="s-layer">
+        <path d="M0 0L38 -18 76 0V10L38 29 0 10Z" fill="#183873" stroke="#669aff" stroke-width="1.1" stroke-linejoin="round"/>
+        <path d="M38 19V29L76 10V0Z" fill="#112454" stroke="#5c8ade"/>
+        <path d="M0 0L38 -18 76 0 38 19Z" fill="url(#s-top)" stroke="#b1d4ff" stroke-linejoin="round"/>
+        <path d="M7 8 18 13" stroke="#87ffe6" stroke-width="2.1" stroke-linecap="round"/>
+        <path d="M47 19 69 8" stroke="#627cf5" stroke-width="1.5" stroke-dasharray="2 2"/>
+       </g>
+      </defs>
+      <path d="M0 0H340V220H0Z" fill="url(#s-net)" mask="url(#grid-fade)"/>
+      <g stroke="#478dda" stroke-width="1.3" fill="none">
+       <path id="s-path" d="M-3 125 69 161 143 124 216 160 326 105 M340 173 281 144 181 194 139 173 M79 220 151 184 98 157 65 173 8 145 M97 13 144 36 205 6 322 64"/>
+       <use href="#s-path" stroke="#66ffe1" class="s-packet"/>
+      </g>
+      <g transform="translate(61 64) skewY(-26)">
+       <rect x="-5" y="-2" width="104" height="86" rx="5" fill="#325bd5" stroke="#699af7"/>
+       <rect width="104" height="86" rx="5" fill="url(#s-panel)" stroke="#93bfff" stroke-width="1.4"/>
+       <path d="M0 14H104M22 14V86" stroke="#87baff" stroke-opacity=".55"/>
+       <circle cx="8" cy="7" r="1.7" fill="#fe9c96"/><circle cx="14" cy="7" r="1.7" fill="#f6cc73"/><circle cx="20" cy="7" r="1.7" fill="#7aebd5"/>
+       <path d="M6 24H16 M6 32H16 M6 40H16 M6 48H13" stroke="#89b1ff" stroke-width="2.5" stroke-linecap="round"/>
+       <rect x="29" y="22" width="67" height="36" rx="3" fill="#0f2650" stroke="#4266ac"/>
+       <path d="M33 48L44 40 52 43 61 33 70 39 83 29 92 31V54H33Z" fill="url(#s-glass)"/>
+       <path d="M33 48L44 40 52 43 61 33 70 39 83 29 92 31" stroke="#7affdf" stroke-width="2" fill="none" stroke-linejoin="round"/>
+       <circle cx="83" cy="29" r="3" fill="#c5fff2" class="s-beacon"/>
+       <path d="M31 67H60 M31 74H49 M76 67H93 M76 74H88" stroke="#83acff" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(207 78)">
+       <use href="#s-layer" y="26"/><use href="#s-layer" y="11"/><use href="#s-layer" y="-4"/>
+       <ellipse cx="38" cy="-4" rx="12" ry="6" fill="none" stroke="#c7f4ff" stroke-width="1.3"/>
+       <ellipse cx="38" cy="-4" rx="6" ry="3" fill="#91ffdf" class="s-beacon"/>
+      </g>
+      <g transform="translate(103 108) skewY(26)">
+       <rect x="-4" y="1" width="46" height="78" rx="6" fill="#328995" stroke="#8cffef"/>
+       <rect width="46" height="78" rx="6" fill="#0d2244" stroke="#96f5eb" stroke-width="1.6"/>
+       <path d="M17 5H29" stroke="#73b9c7" stroke-width="2.5" stroke-linecap="round"/>
+       <path d="M6 12H40V40H6Z" fill="#154066"/>
+       <path d="M6 38 15 26 21 33 29 20 40 38" fill="#40babb"/>
+       <circle cx="14" cy="19" r="3" fill="#86ffe4"/>
+       <path d="M8 48H36 M8 54H25" stroke-width="2.5" stroke="#9abef9" stroke-linecap="round"/>
+       <rect x="7" y="62" width="32" height="7" rx="2" fill="#68e5cb"/>
+      </g>
+      <g fill="#9bfff2"><circle cx="281" cy="144" r="2.7"/><circle cx="216" cy="160" r="3"/><circle cx="69" cy="161" r="2.7"/><circle cx="181" cy="194" r="2.7"/><circle cx="144" cy="36" r="2"/></g>
+    </g>
+    <g class="desktop">
+      <text x="40" y="94" class="name">Saiful Islam</text>
+      <text x="42" y="139" class="role">Software Engineer</text>
+      <text x="42" y="186" class="tag">Backend Engineering · Distributed Systems</text>
+      <text x="42" y="215" class="tag">Full-Stack Development · Applied AI</text>
+    </g>
+    <g class="compact">
+      <text x="26" y="86" class="name">Saiful Islam</text>
+      <text x="28" y="136" class="role">Software Engineer</text>
+      <text x="28" y="184" class="tag">Backend · Distributed Systems</text>
+      <text x="28" y="222" class="tag">Full-Stack · Applied AI</text>
+    </g>
+  </g>
+</svg>
