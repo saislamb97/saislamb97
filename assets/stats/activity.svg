@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 210" width="840" height="210" role="img" aria-labelledby="title">
+  <title id="title">Contributions by year. 2023 (399), 2024 (378), 2025 (519), 2026 (1,363). Public repositories by primary language, excluding forks. JavaScript (16), Python (10), TypeScript (6), Java (3), PHP (3), Other or unclassified (10)</title>
+  <style>
+    text { fill: #202936; font: 15px Arial, sans-serif }
+    .panel { fill: #f4f7fb }
+    .separator { stroke: #d6dfe8 }
+    .accent { color: #2261c9; fill: #326cde }
+    .past { fill: #769bed }
+    .label { fill: #4d5c70; font-size: 14px }
+    .number { font-weight: 600; font-size: 31px; letter-spacing: -.6px }
+    .heading { font-weight: 600; font-size: 17px }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #edf4ff }
+      .panel { fill: #151d29 }
+      .separator { stroke: #354353 }
+      .accent { color: #88baff; fill: #88baff }
+      .past { fill: #537dd9 }
+      .label { fill: #b7c7db }
+    }
+  </style>
+  <text class="heading" x="4" y="25">Contributions by year</text>
+  <text x="4" y="59">2023</text>
+  <rect x="88" y="47" width="70.8" height="13" rx="3" class="past"/>
+  <text x="392" y="59" text-anchor="end">399</text>
+  <text x="4" y="93">2024</text>
+  <rect x="88" y="81" width="67.1" height="13" rx="3" class="past"/>
+  <text x="392" y="93" text-anchor="end">378</text>
+  <text x="4" y="127">2025</text>
+  <rect x="88" y="115" width="92.1" height="13" rx="3" class="past"/>
+  <text x="392" y="127" text-anchor="end">519</text>
+  <text x="4" y="161">2026 YTD</text>
+  <rect x="88" y="149" width="242.0" height="13" rx="3" class="accent"/>
+  <text x="392" y="161" text-anchor="end">1,363</text>
+  <g transform="translate(443 0)">
+  <text class="heading" x="4" y="25">Public repositories by primary language</text>
+  <rect x="4.0" y="45" width="126.0" height="14" fill="#dfb626"/>
+  <circle cx="9" cy="86" r="5" fill="#dfb626"/>
+  <text x="22" y="91">JavaScript</text>
+  <text x="187" y="91" text-anchor="end">16</text>
+  <rect x="132.0" y="45" width="78.8" height="14" fill="#3776ab"/>
+  <circle cx="213" cy="86" r="5" fill="#3776ab"/>
+  <text x="226" y="91">Python</text>
+  <text x="391" y="91" text-anchor="end">10</text>
+  <rect x="212.8" y="45" width="47.2" height="14" fill="#285bc7"/>
+  <circle cx="9" cy="119" r="5" fill="#285bc7"/>
+  <text x="22" y="124">TypeScript</text>
+  <text x="187" y="124" text-anchor="end">6</text>
+  <rect x="262.0" y="45" width="23.6" height="14" fill="#c2652a"/>
+  <circle cx="213" cy="119" r="5" fill="#c2652a"/>
+  <text x="226" y="124">Java</text>
+  <text x="391" y="124" text-anchor="end">3</text>
+  <rect x="287.6" y="45" width="23.6" height="14" fill="#8956b7"/>
+  <circle cx="9" cy="152" r="5" fill="#8956b7"/>
+  <text x="22" y="157">PHP</text>
+  <text x="187" y="157" text-anchor="end">3</text>
+  <rect x="313.2" y="45" width="78.8" height="14" fill="#8593a2"/>
+  <circle cx="213" cy="152" r="5" fill="#8593a2"/>
+  <text x="226" y="157">Other or unclassified</text>
+  <text x="391" y="157" text-anchor="end">10</text>
+  </g>
+  <path d="M4 175H836" class="separator"/>
+  <text x="4" y="199" class="label">Updated 26 Dec 2026 · Language counts exclude forks</text>
+</svg>

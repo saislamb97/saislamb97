@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 90" width="840" height="90" role="img" aria-labelledby="title">
+  <title id="title">GitHub activity as of 26 Dec 2026. 1,363 contributions on 179 days this year. 54 public repositories, 48 excluding forks.</title>
+  <style>
+    text { fill: #202936; font: 15px Arial, sans-serif }
+    .panel { fill: #f4f7fb }
+    .separator { stroke: #d6dfe8 }
+    .accent { color: #2261c9; fill: #326cde }
+    .past { fill: #769bed }
+    .label { fill: #4d5c70; font-size: 14px }
+    .number { font-weight: 600; font-size: 31px; letter-spacing: -.6px }
+    .heading { font-weight: 600; font-size: 17px }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #edf4ff }
+      .panel { fill: #151d29 }
+      .separator { stroke: #354353 }
+      .accent { color: #88baff; fill: #88baff }
+      .past { fill: #537dd9 }
+      .label { fill: #b7c7db }
+    }
+  </style>
+  <rect width="840" height="90" rx="9" class="panel"/>
+  <g transform="translate(0 0)">
+  <g class="accent"><path d="M2 12h5m10 0h5M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0Z" transform="translate(18 23) scale(.9)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="49" y="45" class="number">1,363</text>
+  <text x="18" y="68" class="label">Contributions in 2026</text>
+  </g>
+  <g transform="translate(210 0)">
+  <path d="M0 16V72" class="separator"/>
+  <g class="accent"><path d="M5 5h14q2 0 2 2v13q0 2-2 2H5q-2 0-2-2V7q0-2 2-2Zm2-3v6m10-6v6M3 10h18M8 16l3 3 5-6" transform="translate(18 23) scale(.9)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="49" y="45" class="number">179</text>
+  <text x="18" y="68" class="label">Active days in 2026</text>
+  </g>
+  <g transform="translate(420 0)">
+  <path d="M0 16V72" class="separator"/>
+  <g class="accent"><path d="M5 20V5a3 3 0 0 1 3-3h11v16H8a2 2 0 0 0 0 4h11M9 2v16" transform="translate(18 23) scale(.9)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="49" y="45" class="number">54</text>
+  <text x="18" y="68" class="label">Public repositories</text>
+  </g>
+  <g transform="translate(630 0)">
+  <path d="M0 16V72" class="separator"/>
+  <g class="accent"><path d="M6 3v12m3 3c6 0 9-4 9-9m-9 9a3 3 0 1 0-6 0 3 3 0 0 0 6 0ZM21 6a3 3 0 1 0-6 0 3 3 0 0 0 6 0Z" transform="translate(18 23) scale(.9)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="49" y="45" class="number">48</text>
+  <text x="18" y="68" class="label">Repos excluding forks</text>
+  </g>
+</svg>
